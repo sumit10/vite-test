@@ -13,11 +13,11 @@ export function Hero() {
             <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-4">
               Hi, I'm{" "}
               <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                John Doe
+                Saurav. 
               </span>
             </h1>
             <p className="text-xl md:text-2xl text-purple-600 font-medium mb-4">
-              Full Stack Developer & UI/UX Designer
+              Backend Developer to AI Developer
             </p>
             <p className="text-lg text-gray-600 mb-8 max-w-lg">
               I create beautiful, functional, and user-centered digital
